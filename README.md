@@ -6,9 +6,9 @@ Bem-vindos ao meu perfil GitHub, aqui há muitos projetos finalizados e em desen
 </div>
 <br><br>
   
-- 🤓 Estudando frequentemente, concluindo um TCC em React;  
+- 🤓 Estudando frequentemente, concluí um TCC em React;
 - 📒 Aprendendo JavaScript, React.js e conexão do frontend ao banco de dados com supabase;  
-- 👨‍🎓 Concluindo o Ensino Médio com Técnico em Desenvolvimento de Sistemas na ETEC Antônio Devisate.
+- 👨‍🎓 Concluí o Ensino Médio com Técnico em Desenvolvimento de Sistemas na ETEC Antônio Devisate.
 - ⭐ Prestes a iniciar uma graduação em ADS na Universidade de Marília (UNIMAR) em 2027.  
 <br><br>
 
